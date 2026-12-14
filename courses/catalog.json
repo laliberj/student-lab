@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-09-13T22:59:38.170429+00:00",
+  "updatedAt": "2026-12-14T14:44:33.960535+00:00",
   "items": [
     {
       "subjectId": "data-science-grade-10",
@@ -63,6 +63,46 @@
       "releaseTag": "ds10-m03-v2026.09.1"
     },
     {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "release-manifest",
+      "path": "data-science-grade-10/unit-02/class-01/release-manifest.json",
+      "sha256": "b86ed682ff54a91a7be63befecd4af928d11607674c0783f176428f21689b5ba",
+      "bytes": 8213,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/audit_only_planets.csv.aesgcm",
+      "sha256": "03552a4d425f61ba4ea79b5f0daecd615a1f5d294fee1e588ae6d4578d3761ac",
+      "bytes": 103749,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/audit_opening_rows.csv.aesgcm",
+      "sha256": "e81f87e2092bd7d94912ad5eec9bf8883bfa3620e00f7b09122113a24a65dbbe",
+      "bytes": 1546,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/m07-audit-stage-manifest.json.aesgcm",
+      "sha256": "92794d6e25c69a654ea15198fafb60c45f31c04ebab9d525da6cd3d2c76c8ea3",
+      "bytes": 1865,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
+    },
+    {
       "subjectId": "data-science",
       "unitId": "ds-unit-00",
       "kind": "release-manifest",
@@ -86,11 +126,51 @@
       "subjectId": "data-science",
       "unitId": "ds-unit-02",
       "kind": "release-manifest",
+      "path": "data-science/unit-02/class-01/release-manifest.json",
+      "sha256": "a8190f491ea11fb370db294976a7a7745ea3d04290129d7a0569b46e010ea9fc",
+      "bytes": 3324,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds-u02-c01-v2026.09.2"
+    },
+    {
+      "subjectId": "data-science",
+      "unitId": "ds-unit-02",
+      "kind": "data",
+      "path": "data-science/unit-02/class-01/resources/food-nutrient.csv.aesgcm",
+      "sha256": "c4dcc5f81680dcda2398ac70feebe3216f4790b2b79e9959c5d19d542f78e74c",
+      "bytes": 1139543,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds-u02-c01-v2026.09.2"
+    },
+    {
+      "subjectId": "data-science",
+      "unitId": "ds-unit-02",
+      "kind": "data",
+      "path": "data-science/unit-02/class-01/resources/food-record-receipts.csv.aesgcm",
+      "sha256": "82f2cb3ba0ba5b9829d48ecfefa12f594a4c24f0ed130b4770bd35209dcc923f",
+      "bytes": 2305955,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds-u02-c01-v2026.09.2"
+    },
+    {
+      "subjectId": "data-science",
+      "unitId": "ds-unit-02",
+      "kind": "data",
+      "path": "data-science/unit-02/class-01/resources/nutrient.csv.aesgcm",
+      "sha256": "5612fa7dfc36ebc642498426ef50e19360242c7642c83ee8659df2118f3383ee",
+      "bytes": 131,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds-u02-c01-v2026.09.2"
+    },
+    {
+      "subjectId": "data-science",
+      "unitId": "ds-unit-02",
+      "kind": "release-manifest",
       "path": "data-science/unit-02/class-02/release-manifest.json",
-      "sha256": "e55591e667e7cc6a5eba1e91aaa099132be7e659f5c962f939a82d36456aa6d9",
-      "bytes": 3313,
-      "publishedAt": "2026-09-13T22:59:38.170429+00:00",
-      "releaseTag": "ds-u02-c02-v2026.09.1"
+      "sha256": "08041d0063c60bad170d4829363d8a4e0427f6a8b5e419473032196ff8f0218b",
+      "bytes": 1951,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds-u02-santa-v2026.12.1"
     },
     {
       "subjectId": "data-science",
@@ -121,6 +201,16 @@
       "bytes": 131,
       "publishedAt": "2026-09-13T22:59:38.170429+00:00",
       "releaseTag": "ds-u02-c02-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science",
+      "unitId": "ds-unit-02",
+      "kind": "data",
+      "path": "data-science/unit-02/class-02/resources/santa-mailroom-letters.csv.aesgcm",
+      "sha256": "f32264283f94c85fc69043c00956152c7ba43d3490180a2ee5f756c65fbf315b",
+      "bytes": 18819,
+      "publishedAt": "2026-12-14T14:44:33.960535+00:00",
+      "releaseTag": "ds-u02-santa-v2026.12.1"
     }
   ]
 }

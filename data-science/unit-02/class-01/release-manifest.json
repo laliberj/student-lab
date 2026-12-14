@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "student-data-release-v1",
+  "resolverSchemaVersion": 2,
+  "repository": "laliberj/student-lab",
+  "subjectId": "data-science",
+  "unitId": "ds-unit-02",
+  "classId": "ds-unit-02-session-01",
+  "artifactId": "ds-u02-records-notebook",
+  "releaseVersion": "2026.09.2",
+  "immutableRef": "ds-u02-c01-v2026.09.2",
+  "publicRoot": "data-science/unit-02/class-01",
+  "sourceNote": "Frozen USDA FoodData Central supplier label records for Unit 2.",
+  "notebook": {
+    "public": false,
+    "deliveryChannel": "private-classroom-drive",
+    "sha256": "49bb53ffb346a912605cdbb44907529cec4c9c276a43dada17bf431dc45bf18b",
+    "bytes": 50637,
+    "minimumResolverSchemaVersion": 2
+  },
+  "resources": [
+    {
+      "resourceId": "ds-u02-source-food-nutrient",
+      "path": "data-science/unit-02/class-01/resources/food-nutrient.csv.aesgcm",
+      "sha256": "c4dcc5f81680dcda2398ac70feebe3216f4790b2b79e9959c5d19d542f78e74c",
+      "bytes": 1139543,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "id",
+        "fdc_id",
+        "nutrient_id",
+        "amount"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "food-nutrient.csv",
+        "plaintextSha256": "5558095c32d054e21878441e7694a2db9300153109d18b429cd155da04135843",
+        "plaintextBytes": 1139507
+      }
+    },
+    {
+      "resourceId": "ds-u02-source-food-record-receipts",
+      "path": "data-science/unit-02/class-01/resources/food-record-receipts.csv.aesgcm",
+      "sha256": "82f2cb3ba0ba5b9829d48ecfefa12f594a4c24f0ed130b4770bd35209dcc923f",
+      "bytes": 2305955,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "source_release",
+        "food_source_row",
+        "branded_source_row",
+        "fdc_id",
+        "gtin_upc",
+        "publication_date",
+        "branded_food_category"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "food-record-receipts.csv",
+        "plaintextSha256": "cc09538297ef92521309b38addbfd1004c24e4e7f9bc1c8062638dfbaba6d20b",
+        "plaintextBytes": 2305919
+      }
+    },
+    {
+      "resourceId": "ds-u02-source-nutrient",
+      "path": "data-science/unit-02/class-01/resources/nutrient.csv.aesgcm",
+      "sha256": "5612fa7dfc36ebc642498426ef50e19360242c7642c83ee8659df2118f3383ee",
+      "bytes": 131,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "id",
+        "name",
+        "unit_name"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "nutrient.csv",
+        "plaintextSha256": "ddceed29f403c07f27577efc7034030d2c75b5335dc2f18b0e8c60558612bdd1",
+        "plaintextBytes": 95
+      }
+    }
+  ],
+  "heldResourceExclusions": [
+    {
+      "resourceId": "ds-u02-private-reports",
+      "public": false,
+      "publicCiphertext": false,
+      "availability": "private-checkpoint-or-teacher-only",
+      "deliveryChannel": "teacher-or-cohort-controlled"
+    }
+  ],
+  "launch": {
+    "notebookPublic": false,
+    "deliveryChannel": "private-classroom-drive"
+  }
+}
