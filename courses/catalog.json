@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-09-13T22:59:38.170429+00:00",
+  "updatedAt": "2026-12-14T14:22:37.878487+00:00",
   "items": [
     {
       "subjectId": "data-science-grade-10",
@@ -61,6 +61,46 @@
       "bytes": 1379,
       "publishedAt": "2026-09-13T22:59:38.170429+00:00",
       "releaseTag": "ds10-m03-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "release-manifest",
+      "path": "data-science-grade-10/unit-02/class-01/release-manifest.json",
+      "sha256": "b86ed682ff54a91a7be63befecd4af928d11607674c0783f176428f21689b5ba",
+      "bytes": 8213,
+      "publishedAt": "2026-12-14T14:22:37.878487+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/audit_only_planets.csv.aesgcm",
+      "sha256": "03552a4d425f61ba4ea79b5f0daecd615a1f5d294fee1e588ae6d4578d3761ac",
+      "bytes": 103749,
+      "publishedAt": "2026-12-14T14:22:37.878487+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/audit_opening_rows.csv.aesgcm",
+      "sha256": "e81f87e2092bd7d94912ad5eec9bf8883bfa3620e00f7b09122113a24a65dbbe",
+      "bytes": 1546,
+      "publishedAt": "2026-12-14T14:22:37.878487+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/m07-audit-stage-manifest.json.aesgcm",
+      "sha256": "92794d6e25c69a654ea15198fafb60c45f31c04ebab9d525da6cd3d2c76c8ea3",
+      "bytes": 1865,
+      "publishedAt": "2026-12-14T14:22:37.878487+00:00",
+      "releaseTag": "ds10-m07-v2026.09.1"
     },
     {
       "subjectId": "data-science",
