@@ -6,22 +6,22 @@
   "unitId": "ds10-exoplanet-regression",
   "classId": "ds10-exoplanet-regression-session-01",
   "artifactId": "ds10-m07-m12-exoplanet-notebook",
-  "releaseVersion": "2026.09.1",
-  "immutableRef": "ds10-m07-v2026.09.1",
+  "releaseVersion": "2026.12.1",
+  "immutableRef": "ds10-u02-model-v2026.12.1",
   "publicRoot": "data-science-grade-10/unit-02/class-01",
   "sourceNote": "Data: NASA Exoplanet Archive, operated by Caltech under contract with NASA's Exoplanet Exploration Program. Planetary Systems Composite Parameters, DOI 10.26133/NEA13. Archive and literature credits: https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html. This classroom subset contains published measurements and source flags.",
   "notebook": {
     "public": false,
     "deliveryChannel": "private-classroom-drive",
-    "sha256": "18d1956758046d00bdc07696eac4b611f2f9c03daff32e3c1abe2bb0bf3442fe",
-    "bytes": 87056,
+    "sha256": "6c167b9dd96f738ee600b5c1f608f860535a2c1cbb054f5b0ad2dbfb66a2a068",
+    "bytes": 88152,
     "minimumResolverSchemaVersion": 2
   },
   "resources": [
     {
       "resourceId": "ds10-u02-audit-only-planets",
       "path": "data-science-grade-10/unit-02/class-01/resources/audit_only_planets.csv.aesgcm",
-      "sha256": "03552a4d425f61ba4ea79b5f0daecd615a1f5d294fee1e588ae6d4578d3761ac",
+      "sha256": "7d067488d13ffbcc386e99a5a6efcb34002b930f12893690e11371be845879f1",
       "bytes": 103749,
       "availability": "class-start",
       "role": "required",
@@ -53,7 +53,7 @@
     {
       "resourceId": "ds10-u02-audit-opening-rows",
       "path": "data-science-grade-10/unit-02/class-01/resources/audit_opening_rows.csv.aesgcm",
-      "sha256": "e81f87e2092bd7d94912ad5eec9bf8883bfa3620e00f7b09122113a24a65dbbe",
+      "sha256": "c6e1d85523e72948b8059cf9bccde34f33d9c7a06472d6e5502adb7fc97f781d",
       "bytes": 1546,
       "availability": "class-start",
       "role": "required",
@@ -85,7 +85,7 @@
     {
       "resourceId": "ds10-u02-m07-audit-stage-manifest",
       "path": "data-science-grade-10/unit-02/class-01/resources/m07-audit-stage-manifest.json.aesgcm",
-      "sha256": "92794d6e25c69a654ea15198fafb60c45f31c04ebab9d525da6cd3d2c76c8ea3",
+      "sha256": "9c9f6448bcf21692d657f5be2fae39e13a67216733bde390b1f72b2202b6b3f0",
       "bytes": 1865,
       "availability": "class-start",
       "role": "required",
@@ -96,23 +96,51 @@
         "plaintextSha256": "c89890f242abaae9e65047dfaa52ba617985593613e2859635e43219f6192a47",
         "plaintextBytes": 1829
       }
-    }
-  ],
-  "heldResourceExclusions": [
+    },
     {
       "resourceId": "ds10-u02-model-development-planets",
-      "public": false,
-      "publicCiphertext": false,
-      "availability": "private-checkpoint-or-teacher-only",
-      "deliveryChannel": "teacher-or-cohort-controlled"
+      "path": "data-science-grade-10/unit-02/class-01/resources/model_development_planets.csv.aesgcm",
+      "sha256": "4a1685d9630390b02074a8f10ba820dc979e0a551e6a838b94da4e47b6d58382",
+      "bytes": 62606,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "planet_id",
+        "host_id",
+        "mass_earth"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "model_development_planets.csv",
+        "plaintextSha256": "9901dcf1b297f0b29f9b42d1cc7a1e9525edb91caf6b6ddf2c1212e9e6e3c54c",
+        "plaintextBytes": 62570
+      }
     },
     {
       "resourceId": "ds10-u02-model-development-hosts",
-      "public": false,
-      "publicCiphertext": false,
-      "availability": "private-checkpoint-or-teacher-only",
-      "deliveryChannel": "teacher-or-cohort-controlled"
-    },
+      "path": "data-science-grade-10/unit-02/class-01/resources/model_development_hosts.csv.aesgcm",
+      "sha256": "c897644d48911a1d411dd2f46f916811b884a8634340852176989b1df6f72091",
+      "bytes": 55206,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "host_id",
+        "stellar_mass_solar",
+        "stellar_mass_reference_category",
+        "stellar_mass_reference_id",
+        "stellar_mass_conflict"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "model_development_hosts.csv",
+        "plaintextSha256": "1f05210a2b2b5d8c9862c08cc0327244e1146bd4282a302c0db45e442d68bb3a",
+        "plaintextBytes": 55170
+      }
+    }
+  ],
+  "heldResourceExclusions": [
     {
       "resourceId": "ds10-u02-m08-model-stage-manifest",
       "public": false,
