@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:09:34.338698+00:00",
+  "updatedAt": "2026-12-21T14:31:17.721968+00:00",
   "items": [
     {
       "subjectId": "data-science-grade-10",
@@ -67,60 +67,110 @@
       "unitId": "ds10-exoplanet-regression",
       "kind": "release-manifest",
       "path": "data-science-grade-10/unit-02/class-01/release-manifest.json",
-      "sha256": "1c3457d8e78be43392683df5f305353cfdcc7e4308ad8b9d81fcbdfe10f282e3",
-      "bytes": 9319,
-      "publishedAt": "2026-12-16T16:09:34.338698+00:00",
-      "releaseTag": "ds10-u02-model-v2026.12.1"
+      "sha256": "14d349adcd1ceaec97a66038a28218741ba80ebe7b21c9467b0c23f4b74d053d",
+      "bytes": 11975,
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
     },
     {
       "subjectId": "data-science-grade-10",
       "unitId": "ds10-exoplanet-regression",
       "kind": "data",
       "path": "data-science-grade-10/unit-02/class-01/resources/audit_only_planets.csv.aesgcm",
-      "sha256": "7d067488d13ffbcc386e99a5a6efcb34002b930f12893690e11371be845879f1",
+      "sha256": "aee463424d9db19958a12faec24dcbaeeec48ea7d281f9cdec2c01a9f908ffb5",
       "bytes": 103749,
-      "publishedAt": "2026-12-16T16:09:34.338698+00:00",
-      "releaseTag": "ds10-u02-model-v2026.12.1"
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
     },
     {
       "subjectId": "data-science-grade-10",
       "unitId": "ds10-exoplanet-regression",
       "kind": "data",
       "path": "data-science-grade-10/unit-02/class-01/resources/audit_opening_rows.csv.aesgcm",
-      "sha256": "c6e1d85523e72948b8059cf9bccde34f33d9c7a06472d6e5502adb7fc97f781d",
+      "sha256": "155c6ac68359e55c3fe8c9874c1af8bd16edd9fb2b5799d54261ae4112906de0",
       "bytes": 1546,
-      "publishedAt": "2026-12-16T16:09:34.338698+00:00",
-      "releaseTag": "ds10-u02-model-v2026.12.1"
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/final_held_features.csv.aesgcm",
+      "sha256": "2a700c01703996855df87f9e77a72a898329f4892961d44f7123623540ca918e",
+      "bytes": 34150,
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/final_held_radius_labels.csv.aesgcm",
+      "sha256": "16271d71a005cb427b132349dcec803920ba1f54897b22996b505443c938cfad",
+      "bytes": 11890,
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/fit_radius_labels.csv.aesgcm",
+      "sha256": "1e3a052add68a1053a73d203b839acdd43acedb4599d0c60100cd88a284daaa1",
+      "bytes": 27072,
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/internal_validation_radius_labels.csv.aesgcm",
+      "sha256": "3ef945cde0134eff66ec920aeabc9e2d82afab2c1e1e2c36e20aa496226e497f",
+      "bytes": 9343,
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
     },
     {
       "subjectId": "data-science-grade-10",
       "unitId": "ds10-exoplanet-regression",
       "kind": "data",
       "path": "data-science-grade-10/unit-02/class-01/resources/m07-audit-stage-manifest.json.aesgcm",
-      "sha256": "9c9f6448bcf21692d657f5be2fae39e13a67216733bde390b1f72b2202b6b3f0",
+      "sha256": "fb1f55a7937f6bb7e039cd20ddd74921e1c07071b1ea27034f43d6c7bd6f9b82",
       "bytes": 1865,
-      "publishedAt": "2026-12-16T16:09:34.338698+00:00",
-      "releaseTag": "ds10-u02-model-v2026.12.1"
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
     },
     {
       "subjectId": "data-science-grade-10",
       "unitId": "ds10-exoplanet-regression",
       "kind": "data",
       "path": "data-science-grade-10/unit-02/class-01/resources/model_development_hosts.csv.aesgcm",
-      "sha256": "c897644d48911a1d411dd2f46f916811b884a8634340852176989b1df6f72091",
+      "sha256": "9ea322dcc82e111dfb769938f3b474bc711da89cb0d7699f1b7d4968e5ceb8c3",
       "bytes": 55206,
-      "publishedAt": "2026-12-16T16:09:34.338698+00:00",
-      "releaseTag": "ds10-u02-model-v2026.12.1"
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
     },
     {
       "subjectId": "data-science-grade-10",
       "unitId": "ds10-exoplanet-regression",
       "kind": "data",
       "path": "data-science-grade-10/unit-02/class-01/resources/model_development_planets.csv.aesgcm",
-      "sha256": "4a1685d9630390b02074a8f10ba820dc979e0a551e6a838b94da4e47b6d58382",
+      "sha256": "d7839316c917ace3628bfc8eda8c85f6487db4225d67ab53f91166426ad4e658",
       "bytes": 62606,
-      "publishedAt": "2026-12-16T16:09:34.338698+00:00",
-      "releaseTag": "ds10-u02-model-v2026.12.1"
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
+    },
+    {
+      "subjectId": "data-science-grade-10",
+      "unitId": "ds10-exoplanet-regression",
+      "kind": "data",
+      "path": "data-science-grade-10/unit-02/class-01/resources/model_development_radius_uncertainty.csv.aesgcm",
+      "sha256": "57b903b1a2977753038f32bf9d6e72977aaae43bea8272f40a79bedfc5fa1bbf",
+      "bytes": 45719,
+      "publishedAt": "2026-12-21T14:31:17.721968+00:00",
+      "releaseTag": "ds10-u02-all-data-v2026.12.2"
     },
     {
       "subjectId": "data-science",

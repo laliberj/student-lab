@@ -6,22 +6,22 @@
   "unitId": "ds10-exoplanet-regression",
   "classId": "ds10-exoplanet-regression-session-01",
   "artifactId": "ds10-m07-m12-exoplanet-notebook",
-  "releaseVersion": "2026.12.1",
-  "immutableRef": "ds10-u02-model-v2026.12.1",
+  "releaseVersion": "2026.12.2",
+  "immutableRef": "ds10-u02-all-data-v2026.12.2",
   "publicRoot": "data-science-grade-10/unit-02/class-01",
   "sourceNote": "Data: NASA Exoplanet Archive, operated by Caltech under contract with NASA's Exoplanet Exploration Program. Planetary Systems Composite Parameters, DOI 10.26133/NEA13. Archive and literature credits: https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html. This classroom subset contains published measurements and source flags.",
   "notebook": {
     "public": false,
     "deliveryChannel": "private-classroom-drive",
-    "sha256": "6c167b9dd96f738ee600b5c1f608f860535a2c1cbb054f5b0ad2dbfb66a2a068",
-    "bytes": 88152,
+    "sha256": "99d27cb3128e1a3d956b421756ccdfa49b6fa645887a51192f0bbefeca87f4cd",
+    "bytes": 90677,
     "minimumResolverSchemaVersion": 2
   },
   "resources": [
     {
       "resourceId": "ds10-u02-audit-only-planets",
       "path": "data-science-grade-10/unit-02/class-01/resources/audit_only_planets.csv.aesgcm",
-      "sha256": "7d067488d13ffbcc386e99a5a6efcb34002b930f12893690e11371be845879f1",
+      "sha256": "aee463424d9db19958a12faec24dcbaeeec48ea7d281f9cdec2c01a9f908ffb5",
       "bytes": 103749,
       "availability": "class-start",
       "role": "required",
@@ -53,7 +53,7 @@
     {
       "resourceId": "ds10-u02-audit-opening-rows",
       "path": "data-science-grade-10/unit-02/class-01/resources/audit_opening_rows.csv.aesgcm",
-      "sha256": "c6e1d85523e72948b8059cf9bccde34f33d9c7a06472d6e5502adb7fc97f781d",
+      "sha256": "155c6ac68359e55c3fe8c9874c1af8bd16edd9fb2b5799d54261ae4112906de0",
       "bytes": 1546,
       "availability": "class-start",
       "role": "required",
@@ -85,7 +85,7 @@
     {
       "resourceId": "ds10-u02-m07-audit-stage-manifest",
       "path": "data-science-grade-10/unit-02/class-01/resources/m07-audit-stage-manifest.json.aesgcm",
-      "sha256": "9c9f6448bcf21692d657f5be2fae39e13a67216733bde390b1f72b2202b6b3f0",
+      "sha256": "fb1f55a7937f6bb7e039cd20ddd74921e1c07071b1ea27034f43d6c7bd6f9b82",
       "bytes": 1865,
       "availability": "class-start",
       "role": "required",
@@ -100,7 +100,7 @@
     {
       "resourceId": "ds10-u02-model-development-planets",
       "path": "data-science-grade-10/unit-02/class-01/resources/model_development_planets.csv.aesgcm",
-      "sha256": "4a1685d9630390b02074a8f10ba820dc979e0a551e6a838b94da4e47b6d58382",
+      "sha256": "d7839316c917ace3628bfc8eda8c85f6487db4225d67ab53f91166426ad4e658",
       "bytes": 62606,
       "availability": "class-start",
       "role": "required",
@@ -120,7 +120,7 @@
     {
       "resourceId": "ds10-u02-model-development-hosts",
       "path": "data-science-grade-10/unit-02/class-01/resources/model_development_hosts.csv.aesgcm",
-      "sha256": "c897644d48911a1d411dd2f46f916811b884a8634340852176989b1df6f72091",
+      "sha256": "9ea322dcc82e111dfb769938f3b474bc711da89cb0d7699f1b7d4968e5ceb8c3",
       "bytes": 55206,
       "availability": "class-start",
       "role": "required",
@@ -138,18 +138,112 @@
         "plaintextSha256": "1f05210a2b2b5d8c9862c08cc0327244e1146bd4282a302c0db45e442d68bb3a",
         "plaintextBytes": 55170
       }
+    },
+    {
+      "resourceId": "ds10-u02-fit-radius-labels",
+      "path": "data-science-grade-10/unit-02/class-01/resources/fit_radius_labels.csv.aesgcm",
+      "sha256": "1e3a052add68a1053a73d203b839acdd43acedb4599d0c60100cd88a284daaa1",
+      "bytes": 27072,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "planet_id",
+        "radius_earth"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "fit_radius_labels.csv",
+        "plaintextSha256": "6f42bf5d906994751b52f4f6cb74b93afbee2693febf68a27d6f755f5e9fcc98",
+        "plaintextBytes": 27036
+      }
+    },
+    {
+      "resourceId": "ds10-u02-internal-validation-radius-labels",
+      "path": "data-science-grade-10/unit-02/class-01/resources/internal_validation_radius_labels.csv.aesgcm",
+      "sha256": "3ef945cde0134eff66ec920aeabc9e2d82afab2c1e1e2c36e20aa496226e497f",
+      "bytes": 9343,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "planet_id",
+        "radius_earth"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "internal_validation_radius_labels.csv",
+        "plaintextSha256": "77e7af681131c7eeb4911b0b38f0658e1fd6e888f0cd3a269ec48984d9a4121f",
+        "plaintextBytes": 9307
+      }
+    },
+    {
+      "resourceId": "ds10-u02-final-held-features",
+      "path": "data-science-grade-10/unit-02/class-01/resources/final_held_features.csv.aesgcm",
+      "sha256": "2a700c01703996855df87f9e77a72a898329f4892961d44f7123623540ca918e",
+      "bytes": 34150,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "held_planet_id",
+        "held_host_id",
+        "mass_earth",
+        "stellar_mass_solar",
+        "stellar_mass_reference_category",
+        "stellar_mass_reference_id",
+        "stellar_mass_conflict"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "final_held_features.csv",
+        "plaintextSha256": "f44355038a6cb73eda08931eabfb122c5a1ac1b0ca070981b6558f1067b8c139",
+        "plaintextBytes": 34114
+      }
+    },
+    {
+      "resourceId": "ds10-u02-final-held-radius-labels",
+      "path": "data-science-grade-10/unit-02/class-01/resources/final_held_radius_labels.csv.aesgcm",
+      "sha256": "16271d71a005cb427b132349dcec803920ba1f54897b22996b505443c938cfad",
+      "bytes": 11890,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "held_planet_id",
+        "radius_earth"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "final_held_radius_labels.csv",
+        "plaintextSha256": "f44355fabf19111cc71e9b0ff82681d800ac7c7e43b955cb117834900b0e9942",
+        "plaintextBytes": 11854
+      }
+    },
+    {
+      "resourceId": "ds10-u02-model-development-radius-uncertainty",
+      "path": "data-science-grade-10/unit-02/class-01/resources/model_development_radius_uncertainty.csv.aesgcm",
+      "sha256": "57b903b1a2977753038f32bf9d6e72977aaae43bea8272f40a79bedfc5fa1bbf",
+      "bytes": 45719,
+      "availability": "class-start",
+      "role": "required",
+      "allowedColumns": [
+        "planet_id",
+        "radius_error_plus_earth",
+        "radius_error_minus_earth"
+      ],
+      "encryption": {
+        "algorithm": "AES-256-GCM",
+        "envelope": "curriculum-studio-aesgcm-v1",
+        "plaintextFilename": "model_development_radius_uncertainty.csv",
+        "plaintextSha256": "637e89c63bc33afd9370be6df6fcc682d477be49c2af1bb090649a2cabedb0ae",
+        "plaintextBytes": 45683
+      }
     }
   ],
   "heldResourceExclusions": [
     {
       "resourceId": "ds10-u02-m08-model-stage-manifest",
-      "public": false,
-      "publicCiphertext": false,
-      "availability": "private-checkpoint-or-teacher-only",
-      "deliveryChannel": "teacher-or-cohort-controlled"
-    },
-    {
-      "resourceId": "ds10-u02-fit-radius-labels",
       "public": false,
       "publicCiphertext": false,
       "availability": "private-checkpoint-or-teacher-only",
@@ -163,13 +257,6 @@
       "deliveryChannel": "teacher-or-cohort-controlled"
     },
     {
-      "resourceId": "ds10-u02-internal-validation-radius-labels",
-      "public": false,
-      "publicCiphertext": false,
-      "availability": "private-checkpoint-or-teacher-only",
-      "deliveryChannel": "teacher-or-cohort-controlled"
-    },
-    {
       "resourceId": "ds10-u02-m10-validation-labels-stage-manifest",
       "public": false,
       "publicCiphertext": false,
@@ -177,21 +264,7 @@
       "deliveryChannel": "teacher-or-cohort-controlled"
     },
     {
-      "resourceId": "ds10-u02-final-held-features",
-      "public": false,
-      "publicCiphertext": false,
-      "availability": "private-checkpoint-or-teacher-only",
-      "deliveryChannel": "teacher-or-cohort-controlled"
-    },
-    {
       "resourceId": "ds10-u02-m11-final-features-stage-manifest",
-      "public": false,
-      "publicCiphertext": false,
-      "availability": "private-checkpoint-or-teacher-only",
-      "deliveryChannel": "teacher-or-cohort-controlled"
-    },
-    {
-      "resourceId": "ds10-u02-final-held-radius-labels",
       "public": false,
       "publicCiphertext": false,
       "availability": "private-checkpoint-or-teacher-only",
@@ -227,13 +300,6 @@
     },
     {
       "resourceId": "ds10-u02-reserve-labels-stage-manifest",
-      "public": false,
-      "publicCiphertext": false,
-      "availability": "private-checkpoint-or-teacher-only",
-      "deliveryChannel": "teacher-or-cohort-controlled"
-    },
-    {
-      "resourceId": "ds10-u02-model-development-radius-uncertainty",
       "public": false,
       "publicCiphertext": false,
       "availability": "private-checkpoint-or-teacher-only",
